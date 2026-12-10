@@ -1,3 +1,7 @@
 /vendor/
 /.phpunit.cache/
 /coverage/
+/AGENTS.md
+.env
+.env.*
+!.env.example

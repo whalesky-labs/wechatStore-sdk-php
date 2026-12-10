@@ -104,6 +104,23 @@ final class WechatStoreClientTest extends TestCase
         }
     }
 
+    public function testEveryDocumentedApiDispatchesThroughItsGeneratedClientMethod(): void
+    {
+        $transport = new FakeTransport();
+        $client = new WechatStoreClient(options: ['accessToken' => 'test-token'], transport: $transport);
+        $manifest = $client->apiManifest();
+
+        foreach ($manifest as $api) {
+            $client->{$api['name']}()->send();
+            $request = $transport->requests[array_key_last($transport->requests)];
+
+            self::assertSame($api['method'], $request['method'], $api['name'] . ' HTTP method');
+            self::assertSame($api['endpoint'], $request['url'], $api['name'] . ' endpoint');
+        }
+
+        self::assertCount(count($manifest), $transport->requests);
+    }
+
     public function testCallbackCatalogAndDispatcherCoverDocumentedEvents(): void
     {
         $dispatcher = new EventDispatcher();

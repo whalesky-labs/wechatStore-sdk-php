@@ -15,11 +15,13 @@ Records user-visible changes for each SDK release.
 - 新增 multipart 图片上传支持和官方文档描述的视频上传 API 调用流程。
 - 新增 FPM、CLI 和 Swoole/OpenSwoole 协程环境的自动识别。可通过 `WechatStoreClient::setRuntimeMode()` 或 `WECHATSTORE_RUNTIME_MODE` 环境变量覆盖运行模式，同时兼容 `OCEANENGINE_RUNTIME_MODE`。
 - 新增项目安装与使用说明、API 清单导入脚本、测试覆盖，以及 CI 和发布工作流。
+- 新增本地 `.env` 配置模板和接口调试脚本，支持配置凭证、接口名称及 JSON 请求参数。
 
 #### 变更
 
 - FPM 和 CLI 模式默认复用配置相同的 Guzzle Client。Swoole 模式默认绕过全局 Client 池。
 - 为全部 292 个 API 请求类添加接口名称和类名注释，并更新生成器以保留该格式。
+- 补充全部 292 个 API 快捷方法的模拟分发测试，校验请求路径和 HTTP 方法。
 
 ### English
 
@@ -31,8 +33,10 @@ Records user-visible changes for each SDK release.
 - Added multipart image upload support and the documented video upload API flow.
 - Added automatic runtime detection for FPM, CLI, and Swoole/OpenSwoole coroutine environments. Runtime mode can be overridden with `WechatStoreClient::setRuntimeMode()` or the `WECHATSTORE_RUNTIME_MODE` environment variable. `OCEANENGINE_RUNTIME_MODE` is also supported for compatibility.
 - Added repository setup instructions, API catalog import scripts, test coverage, and CI and release workflows.
+- Added a local `.env` template and API debugging script for credentials, API names, and JSON request parameters.
 
 #### Changed
 
 - Reuse Guzzle clients with matching configuration in FPM and CLI modes. Swoole mode bypasses the global client pool by default.
 - Added API name and class annotations to all 292 API request classes, and updated the generator to preserve this format.
+- Added mock dispatch tests for all 292 API client methods, validating request paths and HTTP methods.

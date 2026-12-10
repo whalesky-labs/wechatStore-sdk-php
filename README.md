@@ -117,6 +117,16 @@ $order = $client->api('getorder', [
 
 API 字段名称和嵌套结构遵循官方文档。每个 API 的参数及响应字段可以在接口清单中检索，平台的权限要求和业务必填条件仍以相应接口文档为准。
 
+### 本地接口调试
+
+复制 `.env.example` 为 `.env`，填写小店 AppID、AppSecret 和 access_token。设置 `WECHATSTORE_API_NAME` 为要调用的官方接口英文名，并将业务参数写入 `WECHATSTORE_API_PARAMS_JSON`。然后执行：
+
+```bash
+php examples/local-api-call.php
+```
+
+例如，查询订单时可以设置 `WECHATSTORE_API_NAME=Getorder`，并将 `WECHATSTORE_API_PARAMS_JSON` 设置为 `{"order_id":"3700000000000000001"}`。本地 `.env` 已加入 Git 忽略规则，不会被提交。
+
 ## 商家自研接入
 
 商家自研模式使用小店 `access_token`。初始化客户端时设置默认 Token，SDK 会按接口定义将其放入请求查询参数。
