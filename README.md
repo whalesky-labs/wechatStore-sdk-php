@@ -12,31 +12,32 @@
 
 <p align="center">
   <a href="composer.json"><img src="https://img.shields.io/badge/PHP-%3E%3D8.1-777BB4?logo=php&logoColor=white" alt="PHP >= 8.1"></a>
-  <a href="composer.json"><img src="https://img.shields.io/badge/Composer-whalesky--labs%2Fwechatstore--sdk--php-885630?logo=composer&logoColor=white" alt="Composer package"></a>
+  <a href="https://github.com/whalesky-labs/wechatStore-sdk-php/actions/workflows/ci.yml"><img src="https://github.com/whalesky-labs/wechatStore-sdk-php/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-green.svg" alt="MIT License"></a>
 </p>
 
-`whalesky-labs/wechatstore-sdk-php` 是面向微信小店开放平台的 PHP SDK，提供官方 API 客户端方法、统一 HTTP 传输、Token 注入、服务商授权工具、资源上传及消息回调处理。
+`whalesky-labs/wechatstore-sdk-php` 是面向微信小店开放平台的 PHP SDK，提供 API 请求类与客户端快捷方法，并封装 HTTP 传输、Token 注入、服务商授权、文件上传和消息回调处理。
 
-微信开放文档是接口名称、地址、参数、权限和业务行为的权威来源。本项目维护 PHP 调用层和从官方文档导入的接口清单。SDK 不会代替微信平台授予应用权限，也不会改变平台的业务校验规则。
+本项目由社区维护，不是微信官方 SDK。微信开放平台文档是接口名称、地址、参数、权限和业务行为的权威来源。本项目提供 PHP 调用层，并维护从官方文档导入的接口清单。SDK 不会为应用开通接口权限，也不会绕过微信平台的业务校验。
 
-当前 API 清单来自微信小店官方文档目录 `/doc/store/shop/API/`，包含 292 个 API 文档页和 46 个文档分类。消息推送清单包含官方回调说明目录中的 43 个事件文档页。完整接口定义位于 [`resources/api-manifest.json`](resources/api-manifest.json)，回调事件定义位于 [`resources/callback-manifest.json`](resources/callback-manifest.json)。
+当前接口清单基于微信小店官方 API 文档目录 `/doc/store/shop/API/` 导入，包含 292 个接口和 46 个分类。回调清单包含官方文档中的 43 种事件。接口和回调定义分别见 [`resources/api-manifest.json`](resources/api-manifest.json) 与 [`resources/callback-manifest.json`](resources/callback-manifest.json)。
 
 ## 运行要求
 
 - PHP 8.1 或更高版本
-- JSON、OpenSSL、SimpleXML 扩展
+- PHP 扩展：JSON、OpenSSL、SimpleXML
 - Composer 2
-- 可访问微信开放平台 HTTPS 网关的 HTTP 运行环境
+- 可通过 HTTPS 访问微信开放平台 API 网关
 
-运行时依赖为 Guzzle 7。默认客户端适用于 PHP-FPM、普通 CLI 和长驻进程，可通过 `TransportInterface` 注入项目自己的 HTTP 实现。
+SDK 使用 Guzzle 7 发送 HTTP 请求。默认传输实现适用于 PHP-FPM、CLI 和常驻进程，也可以通过 `TransportInterface` 接入自定义 HTTP 实现。
 
 ### 运行环境自适配
 
-- 默认 `auto`，自动识别 PHP-FPM、CLI 和 Swoole 协程环境。
-- FPM 和 CLI 模式下，SDK 默认复用配置相同的 Guzzle Client。
-- Swoole 模式下，SDK 默认跳过全局 Client 池，为每个 SDK 客户端创建独立的 Guzzle Client。
-- 可通过 `WechatStoreSdk\Client\WechatStoreClient::setRuntimeMode('fpm|cli|swoole|auto')` 手动覆盖运行模式。
-- 也可通过环境变量 `WECHATSTORE_RUNTIME_MODE` 设置运行模式，同时兼容 `OCEANENGINE_RUNTIME_MODE`。
+- 默认运行模式为 `auto`，SDK 会识别 PHP-FPM、CLI 和 Swoole/OpenSwoole 协程环境。
+- 在 PHP-FPM 和 CLI 模式下，配置相同的客户端默认复用 Guzzle Client。
+- 在 Swoole 协程模式下，SDK 默认不复用全局 Client 池，为每个 SDK 客户端创建独立的 Guzzle Client。
+- 可调用 `WechatStoreSdk\Client\WechatStoreClient::setRuntimeMode('fpm|cli|swoole|auto')` 手动设置运行模式。
+- 也可通过 `WECHATSTORE_RUNTIME_MODE` 环境变量设置运行模式。为兼容旧配置，SDK 同时读取 `OCEANENGINE_RUNTIME_MODE`。
 
 手动设置运行模式的示例：
 
@@ -48,39 +49,19 @@ WechatStoreClient::setRuntimeMode('swoole');
 
 ## 安装
 
-目前 SDK 尚未发布至 Packagist。可在本地项目中配置 Composer path repository：
-
-```json
-{
-  "repositories": [
-    {
-      "type": "path",
-      "url": "/path/to/wechatStore-sdk-php",
-      "options": {
-        "symlink": true
-      }
-    }
-  ],
-  "require": {
-    "whalesky-labs/wechatstore-sdk-php": "dev-main"
-  }
-}
-```
-
-进入 SDK 仓库安装开发依赖并运行测试：
+在业务项目根目录运行以下命令，通过 Composer 从 Packagist 安装 SDK。
 
 ```bash
-composer install
-composer test
+composer require whalesky-labs/wechatstore-sdk-php
 ```
 
-SDK 发布到 Packagist 后，项目可使用 `composer require whalesky-labs/wechatstore-sdk-php` 安装。
+各版本的变更记录见[更新日志](CHANGELOG.md)。
 
 ## 快速开始
 
-接口方法使用官方文档中的英文接口名。客户端为每个接口提供快捷方法，调用返回 `PendingRequest`，通过 `setParams()` 设置业务参数并使用 `send()` 发送请求。
+客户端为每个接口提供快捷方法，方法名对应官方接口英文名。调用方法后会返回 `PendingRequest`，使用 `setParams()` 设置请求参数，再调用 `send()` 发送请求。
 
-每个接口都有独立请求类，位于 `src/Api/` 下并继承 `WechatStoreSdk\Client\RpcRequest`。请求类声明接口路径、HTTP 方法和内容类型，客户端负责补全微信 API 域名并发送请求，使用者只需传入业务参数。
+每个接口均有独立请求类，位于 `src/Api/` 并继承 `WechatStoreSdk\Client\RpcRequest`。请求类声明接口路径、HTTP 方法和内容类型。客户端根据请求类和接口清单构造请求，业务代码传入接口所需参数即可。
 
 ```php
 <?php
@@ -107,7 +88,7 @@ try {
 }
 ```
 
-也可以使用官方接口英文名直接调用：
+也可以通过 `api()` 和官方接口英文名调用：
 
 ```php
 $order = $client->api('getorder', [
@@ -115,17 +96,17 @@ $order = $client->api('getorder', [
 ]);
 ```
 
-API 字段名称和嵌套结构遵循官方文档。每个 API 的参数及响应字段可以在接口清单中检索，平台的权限要求和业务必填条件仍以相应接口文档为准。
+请求字段名称和嵌套结构遵循官方文档。接口清单记录了已导入的请求与响应字段。调用前请查阅对应接口文档，确认权限、必填字段和业务限制。
 
 ### 本地接口调试
 
-复制 `.env.example` 为 `.env`，填写小店 AppID、AppSecret 和 access_token。设置 `WECHATSTORE_API_NAME` 为要调用的官方接口英文名，并将业务参数写入 `WECHATSTORE_API_PARAMS_JSON`。然后执行：
+复制 `.env.example` 为 `.env`，填写小店 AppID、AppSecret 和 access_token。将 `WECHATSTORE_API_NAME` 设为要调用的接口英文名，并在 `WECHATSTORE_API_PARAMS_JSON` 中填写请求参数，然后运行：
 
 ```bash
 php examples/local-api-call.php
 ```
 
-例如，查询订单时可以设置 `WECHATSTORE_API_NAME=Getorder`，并将 `WECHATSTORE_API_PARAMS_JSON` 设置为 `{"order_id":"3700000000000000001"}`。本地 `.env` 已加入 Git 忽略规则，不会被提交。
+例如，查询订单时，将 `WECHATSTORE_API_NAME` 设为 `Getorder`，并将 `WECHATSTORE_API_PARAMS_JSON` 设为 `{"order_id":"3700000000000000001"}`。`.env` 已列入 Git 忽略规则，个人凭证不会随仓库提交。
 
 ## 商家自研接入
 
@@ -357,7 +338,7 @@ find src tests scripts -name '*.php' -print0 | xargs -0 -n1 php -l
 composer cs-check
 ```
 
-代码风格沿用 oceanengine SDK 的 PHP CS Fixer 规则，并在当前仓库配置了项目头注释及本地文件查找范围。检查或修复代码风格：
+项目使用 PHP CS Fixer 检查代码风格。检查或修复代码风格：
 
 ```bash
 composer cs-check
