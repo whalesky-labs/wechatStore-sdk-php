@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ChannelsShopProductShop;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 获取商品受限场景信息。 */
+/**
+ * Name 获取商品受限场景信息
+ * Class Getproductrestrictedinfo.
+ */
 final class Getproductrestrictedinfo extends RpcRequest
 {
     protected string $url = '/channels/ec/product/getproductrestrictedinfo';

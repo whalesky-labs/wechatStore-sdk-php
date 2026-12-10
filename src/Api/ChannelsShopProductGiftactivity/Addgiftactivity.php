@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ChannelsShopProductGiftactivity;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 创建赠品活动。 */
+/**
+ * Name 创建赠品活动
+ * Class Addgiftactivity.
+ */
 final class Addgiftactivity extends RpcRequest
 {
     protected string $url = '/channels/ec/product/activity/add';

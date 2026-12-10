@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\HomepageStorewindow;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 隐藏小店主页商品。 */
+/**
+ * Name 隐藏小店主页商品
+ * Class Hidestorewindowproduct.
+ */
 final class Hidestorewindowproduct extends RpcRequest
 {
     protected string $url = '/channels/ec/store/window/product/hide';

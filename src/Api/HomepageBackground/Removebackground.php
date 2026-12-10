@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\HomepageBackground;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 清空主页背景图并撤销流程中的申请。 */
+/**
+ * Name 清空主页背景图并撤销流程中的申请
+ * Class Removebackground.
+ */
 final class Removebackground extends RpcRequest
 {
     protected string $url = '/channels/ec/basics/homepage/background/remove';

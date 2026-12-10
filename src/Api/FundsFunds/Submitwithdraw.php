@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\FundsFunds;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 商户提现。 */
+/**
+ * Name 商户提现
+ * Class Submitwithdraw.
+ */
 final class Submitwithdraw extends RpcRequest
 {
     protected string $url = '/channels/ec/funds/submitwithdraw';

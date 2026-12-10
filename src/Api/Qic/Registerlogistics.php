@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\Qic;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 自寄快递送检。 */
+/**
+ * Name 自寄快递送检
+ * Class Registerlogistics.
+ */
 final class Registerlogistics extends RpcRequest
 {
     protected string $url = '/channels/ec/qic/inspect/register_logistics';

@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\Platformkf;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 商户处理商家工单。 */
+/**
+ * Name 商户处理商家工单
+ * Class OperateMchTicket.
+ */
 final class OperateMchTicket extends RpcRequest
 {
     protected string $url = '/channels/ec/platformkf/operatemchticket';

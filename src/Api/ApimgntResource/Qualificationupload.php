@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ApimgntResource;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 上传资质图片。 */
+/**
+ * Name 上传资质图片
+ * Class Qualificationupload.
+ */
 final class Qualificationupload extends RpcRequest
 {
     protected string $url = '/shop/ec/basics/qualification/upload';

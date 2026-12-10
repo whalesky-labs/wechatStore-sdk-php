@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\FundsFunds;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 查询订单流水列表。 */
+/**
+ * Name 查询订单流水列表
+ * Class Listorderflow.
+ */
 final class Listorderflow extends RpcRequest
 {
     protected string $url = '/channels/ec/funds/listorderflow';

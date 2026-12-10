@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ChannelsShopProductStock;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 快速更新库存。 */
+/**
+ * Name 快速更新库存
+ * Class Updatestock.
+ */
 final class Updatestock extends RpcRequest
 {
     protected string $url = '/channels/ec/product/stock/update';

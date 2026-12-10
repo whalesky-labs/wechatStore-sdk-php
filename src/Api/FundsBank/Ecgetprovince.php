@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\FundsBank;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 查询大陆银行省份列表。 */
+/**
+ * Name 查询大陆银行省份列表
+ * Class Ecgetprovince.
+ */
 final class Ecgetprovince extends RpcRequest
 {
     protected string $url = '/shop/funds/getprovince';

@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\Warehouse;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 获取地址行政编码。 */
+/**
+ * Name 获取地址行政编码
+ * Class Getaddresscode.
+ */
 final class Getaddresscode extends RpcRequest
 {
     protected string $url = '/channels/ec/basics/addresscode/get';

@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\SupplierAuto;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 获取分配方式。 */
+/**
+ * Name 获取分配方式
+ * Class GetDistribution.
+ */
 final class GetDistribution extends RpcRequest
 {
     protected string $url = '/channels/ec/supplier/relation/get_distribute';

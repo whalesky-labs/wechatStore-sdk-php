@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ChannelsShopProductShop;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 获取商品列表。 */
+/**
+ * Name 获取商品列表
+ * Class Getproductlist.
+ */
 final class Getproductlist extends RpcRequest
 {
     protected string $url = '/channels/ec/product/list/get';

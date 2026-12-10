@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\MiniandstoreBasic;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 上传资料。 */
+/**
+ * Name 上传资料
+ * Class Uploadec.
+ */
 final class Uploadec extends RpcRequest
 {
     protected string $url = '/channels/ec/open/upload';

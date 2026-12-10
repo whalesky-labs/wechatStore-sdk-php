@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ChannelsShopProductGiftactivity;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 停止赠品活动。 */
+/**
+ * Name 停止赠品活动
+ * Class Stopgiftactivity.
+ */
 final class Stopgiftactivity extends RpcRequest
 {
     protected string $url = '/channels/ec/product/activity/stop';

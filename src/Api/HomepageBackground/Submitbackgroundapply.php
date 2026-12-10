@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\HomepageBackground;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 提交背景图申请。 */
+/**
+ * Name 提交背景图申请
+ * Class Submitbackgroundapply.
+ */
 final class Submitbackgroundapply extends RpcRequest
 {
     protected string $url = '/channels/ec/basics/homepage/background/apply/submit';

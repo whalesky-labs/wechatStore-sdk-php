@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\FundsFunds;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 获取资金流水列表。 */
+/**
+ * Name 获取资金流水列表
+ * Class Getfundsflowlist.
+ */
 final class Getfundsflowlist extends RpcRequest
 {
     protected string $url = '/channels/ec/funds/getfundsflowlist';

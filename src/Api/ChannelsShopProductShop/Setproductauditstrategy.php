@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ChannelsShopProductShop;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 设置商品上架策略。 */
+/**
+ * Name 设置商品上架策略
+ * Class Setproductauditstrategy.
+ */
 final class Setproductauditstrategy extends RpcRequest
 {
     protected string $url = '/channels/ec/product/auditstrategy/set';

@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ChannelsShopProductShop;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 获取商品提审限额。 */
+/**
+ * Name 获取商品提审限额
+ * Class Getproductauditquota.
+ */
 final class Getproductauditquota extends RpcRequest
 {
     protected string $url = '/channels/ec/product/getauditquota';

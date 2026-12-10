@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\SupplierOrder;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 搜索代发单。 */
+/**
+ * Name 搜索代发单
+ * Class DropshipSearch.
+ */
 final class DropshipSearch extends RpcRequest
 {
     protected string $url = '/channels/ec/order/dropship/search';

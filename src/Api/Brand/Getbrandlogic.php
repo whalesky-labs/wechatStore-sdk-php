@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\Brand;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 获取品牌资质申请详情。 */
+/**
+ * Name 获取品牌资质申请详情
+ * Class Getbrandlogic.
+ */
 final class Getbrandlogic extends RpcRequest
 {
     protected string $url = '/channels/ec/brand/get';

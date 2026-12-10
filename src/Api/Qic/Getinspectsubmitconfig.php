@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\Qic;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 查询送检配置模板信息。 */
+/**
+ * Name 查询送检配置模板信息
+ * Class Getinspectsubmitconfig.
+ */
 final class Getinspectsubmitconfig extends RpcRequest
 {
     protected string $url = '/channels/ec/qic/inspect/submitconfig/get';

@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ApimgntResource;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 通过mediaid获取数据。 */
+/**
+ * Name 通过mediaid获取数据
+ * Class Getdatabymediaid.
+ */
 final class Getdatabymediaid extends RpcRequest
 {
     protected string $url = '/channels/ec/basics/media/get';

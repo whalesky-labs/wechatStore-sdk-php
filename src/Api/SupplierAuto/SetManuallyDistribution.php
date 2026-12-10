@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\SupplierAuto;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 设置全店订单手动分配。 */
+/**
+ * Name 设置全店订单手动分配
+ * Class SetManuallyDistribution.
+ */
 final class SetManuallyDistribution extends RpcRequest
 {
     protected string $url = '/channels/ec/supplier/relation/set_manually_distribute';

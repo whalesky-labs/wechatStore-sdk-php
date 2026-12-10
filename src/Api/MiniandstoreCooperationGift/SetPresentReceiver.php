@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\MiniandstoreCooperationGift;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 指定礼物收礼者。 */
+/**
+ * Name 指定礼物收礼者
+ * Class SetPresentReceiver.
+ */
 final class SetPresentReceiver extends RpcRequest
 {
     protected string $url = '/channels/ec/order/presentorder/receiver/set';

@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\HomepageStorewindow;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 重新排序主页展示商品。 */
+/**
+ * Name 重新排序主页展示商品
+ * Class Reorderstorewindowproduct.
+ */
 final class Reorderstorewindowproduct extends RpcRequest
 {
     protected string $url = '/channels/ec/store/window/product/reorder';

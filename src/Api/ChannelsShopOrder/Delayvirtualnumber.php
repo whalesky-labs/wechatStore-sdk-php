@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ChannelsShopOrder;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 订单虚拟号延期。 */
+/**
+ * Name 订单虚拟号延期
+ * Class Delayvirtualnumber.
+ */
 final class Delayvirtualnumber extends RpcRequest
 {
     protected string $url = '/channels/ec/order/virtualnumber/delay';

@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\HomepageBanner;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 提交精选展示位申请。 */
+/**
+ * Name 提交精选展示位申请
+ * Class Submitbannerapply.
+ */
 final class Submitbannerapply extends RpcRequest
 {
     protected string $url = '/channels/ec/basics/homepage/banner/apply/submit';

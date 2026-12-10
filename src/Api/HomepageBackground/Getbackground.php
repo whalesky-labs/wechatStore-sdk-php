@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\HomepageBackground;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 查询背景图。 */
+/**
+ * Name 查询背景图
+ * Class Getbackground.
+ */
 final class Getbackground extends RpcRequest
 {
     protected string $url = '/channels/ec/basics/homepage/background/get';

@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ApimgntResource;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 完成视频上传。 */
+/**
+ * Name 完成视频上传
+ * Class VideoFinishupload.
+ */
 final class VideoFinishupload extends RpcRequest
 {
     protected string $url = '/shop/ec/basics/video/finishupload';

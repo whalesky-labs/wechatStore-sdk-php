@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ChannelsShopOrder;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 获取订单详情。 */
+/**
+ * Name 获取订单详情
+ * Class Getorder.
+ */
 final class Getorder extends RpcRequest
 {
     protected string $url = '/channels/ec/order/get';

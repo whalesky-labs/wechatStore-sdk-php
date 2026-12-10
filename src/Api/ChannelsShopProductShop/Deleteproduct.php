@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ChannelsShopProductShop;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 删除商品。 */
+/**
+ * Name 删除商品
+ * Class Deleteproduct.
+ */
 final class Deleteproduct extends RpcRequest
 {
     protected string $url = '/channels/ec/product/delete';

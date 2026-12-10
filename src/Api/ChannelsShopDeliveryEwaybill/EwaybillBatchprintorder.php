@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ChannelsShopDeliveryEwaybill;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 批量打印通知。 */
+/**
+ * Name 批量打印通知
+ * Class EwaybillBatchprintorder.
+ */
 final class EwaybillBatchprintorder extends RpcRequest
 {
     protected string $url = '/channels/ec/logistics/ewaybill/biz/order/batchprint';

@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\Brand;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 新增品牌资质。 */
+/**
+ * Name 新增品牌资质
+ * Class Addbrandlogic.
+ */
 final class Addbrandlogic extends RpcRequest
 {
     protected string $url = '/shop/ec/brand/add';

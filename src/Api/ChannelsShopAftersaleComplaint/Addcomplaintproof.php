@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ChannelsShopAftersaleComplaint;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 商家举证。 */
+/**
+ * Name 商家举证
+ * Class Addcomplaintproof.
+ */
 final class Addcomplaintproof extends RpcRequest
 {
     protected string $url = '/channels/ec/aftersale/addcomplaintproof';

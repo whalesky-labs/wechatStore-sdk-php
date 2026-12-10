@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ChannelsShopAftersaleAftersale;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 商家更新补寄物流信息。 */
+/**
+ * Name 商家更新补寄物流信息
+ * Class Merchantupdatereshipexpress.
+ */
 final class Merchantupdatereshipexpress extends RpcRequest
 {
     protected string $url = '/channels/ec/aftersale/merchantupdatereshipexpress';

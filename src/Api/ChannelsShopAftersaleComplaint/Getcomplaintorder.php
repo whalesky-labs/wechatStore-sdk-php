@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ChannelsShopAftersaleComplaint;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 获取纠纷单。 */
+/**
+ * Name 获取纠纷单
+ * Class Getcomplaintorder.
+ */
 final class Getcomplaintorder extends RpcRequest
 {
     protected string $url = '/channels/ec/aftersale/getcomplaintorder';

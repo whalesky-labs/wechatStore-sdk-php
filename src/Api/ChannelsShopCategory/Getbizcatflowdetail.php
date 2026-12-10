@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ChannelsShopCategory;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 获取店铺的类目审核单详情。 */
+/**
+ * Name 获取店铺的类目审核单详情
+ * Class Getbizcatflowdetail.
+ */
 final class Getbizcatflowdetail extends RpcRequest
 {
     protected string $url = '/shop/ec/category/getbizcatflowdetail';

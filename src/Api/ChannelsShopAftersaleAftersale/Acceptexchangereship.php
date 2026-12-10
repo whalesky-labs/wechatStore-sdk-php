@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ChannelsShopAftersaleAftersale;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 换货发货。 */
+/**
+ * Name 换货发货
+ * Class Acceptexchangereship.
+ */
 final class Acceptexchangereship extends RpcRequest
 {
     protected string $url = '/channels/ec/aftersale/acceptexchangereship';

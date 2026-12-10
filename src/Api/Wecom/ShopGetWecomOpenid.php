@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\Wecom;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 获取关联账号企微id。 */
+/**
+ * Name 获取关联账号企微id
+ * Class ShopGetWecomOpenid.
+ */
 final class ShopGetWecomOpenid extends RpcRequest
 {
     protected string $url = '/channels/ec/wecom/get_wecom_id';

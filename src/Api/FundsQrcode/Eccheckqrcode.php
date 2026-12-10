@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\FundsQrcode;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 查询扫码状态。 */
+/**
+ * Name 查询扫码状态
+ * Class Eccheckqrcode.
+ */
 final class Eccheckqrcode extends RpcRequest
 {
     protected string $url = '/shop/funds/qrcode/check';

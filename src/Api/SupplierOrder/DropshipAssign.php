@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\SupplierOrder;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 分配订单代发。 */
+/**
+ * Name 分配订单代发
+ * Class DropshipAssign.
+ */
 final class DropshipAssign extends RpcRequest
 {
     protected string $url = '/channels/ec/order/dropship/assign';

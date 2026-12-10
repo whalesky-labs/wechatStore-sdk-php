@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ChannelsShopCategory;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 获取店铺的类目权限列表。 */
+/**
+ * Name 获取店铺的类目权限列表
+ * Class Getcategoryrelationlist.
+ */
 final class Getcategoryrelationlist extends RpcRequest
 {
     protected string $url = '/shop/ec/category/get_category_relation_list';

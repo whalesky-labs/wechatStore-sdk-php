@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\MiniandstoreCooperationGift;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 指定礼物单祝福语。 */
+/**
+ * Name 指定礼物单祝福语
+ * Class SetPresentWishmessage.
+ */
 final class SetPresentWishmessage extends RpcRequest
 {
     protected string $url = '/channels/ec/order/presentorder/wishmessage/set';

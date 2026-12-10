@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ChannelsShopAftersaleAftersale;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 代用户发起退差价。 */
+/**
+ * Name 代用户发起退差价
+ * Class Refundpricediff.
+ */
 final class Refundpricediff extends RpcRequest
 {
     protected string $url = '/channels/ec/aftersale/refundpricediff';

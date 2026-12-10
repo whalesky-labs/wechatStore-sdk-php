@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ChannelsShopAftersaleComplaint;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 同步工单。 */
+/**
+ * Name 同步工单
+ * Class MmecapiSyncworkorder.
+ */
 final class MmecapiSyncworkorder extends RpcRequest
 {
     protected string $url = '/channels/ec/aftersale/syncworkorder';

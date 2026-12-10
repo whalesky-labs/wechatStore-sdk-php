@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ChannelsShopProductShop;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 商品立即开售。 */
+/**
+ * Name 商品立即开售
+ * Class Begintimingsale.
+ */
 final class Begintimingsale extends RpcRequest
 {
     protected string $url = '/channels/ec/product/begintimingsale';

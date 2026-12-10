@@ -19,6 +19,7 @@ Records user-visible changes for each SDK release.
 #### 变更
 
 - FPM 和 CLI 模式默认复用配置相同的 Guzzle Client。Swoole 模式默认绕过全局 Client 池。
+- 为全部 292 个 API 请求类添加接口名称和类名注释，并更新生成器以保留该格式。
 
 ### English
 
@@ -34,3 +35,4 @@ Records user-visible changes for each SDK release.
 #### Changed
 
 - Reuse Guzzle clients with matching configuration in FPM and CLI modes. Swoole mode bypasses the global client pool by default.
+- Added API name and class annotations to all 292 API request classes, and updated the generator to preserve this format.

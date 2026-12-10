@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ChannelsShopOrder;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 获取用户预约发货列表。 */
+/**
+ * Name 获取用户预约发货列表
+ * Class Pullshopuserbookinglist.
+ */
 final class Pullshopuserbookinglist extends RpcRequest
 {
     protected string $url = '/channels/ec/order/userbooking/list';

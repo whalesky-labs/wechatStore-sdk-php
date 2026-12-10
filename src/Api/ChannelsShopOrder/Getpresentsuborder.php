@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ChannelsShopOrder;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 获取礼物单的子单列表。 */
+/**
+ * Name 获取礼物单的子单列表
+ * Class Getpresentsuborder.
+ */
 final class Getpresentsuborder extends RpcRequest
 {
     protected string $url = '/channels/ec/order/presentsuborder/get';

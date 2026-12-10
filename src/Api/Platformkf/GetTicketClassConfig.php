@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\Platformkf;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 查询工单分类配置。 */
+/**
+ * Name 查询工单分类配置
+ * Class GetTicketClassConfig.
+ */
 final class GetTicketClassConfig extends RpcRequest
 {
     protected string $url = '/channels/ec/platformkf/getticketclassconfig';

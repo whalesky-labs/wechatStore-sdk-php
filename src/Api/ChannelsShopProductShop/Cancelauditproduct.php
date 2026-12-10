@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ChannelsShopProductShop;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 撤回商品审核。 */
+/**
+ * Name 撤回商品审核
+ * Class Cancelauditproduct.
+ */
 final class Cancelauditproduct extends RpcRequest
 {
     protected string $url = '/channels/ec/product/audit/cancel';

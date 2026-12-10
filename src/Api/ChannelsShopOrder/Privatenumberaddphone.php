@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ChannelsShopOrder;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 添加待认证的手机号。 */
+/**
+ * Name 添加待认证的手机号
+ * Class Privatenumberaddphone.
+ */
 final class Privatenumberaddphone extends RpcRequest
 {
     protected string $url = '/channels/ec/merchant/privatenumber/addphone';

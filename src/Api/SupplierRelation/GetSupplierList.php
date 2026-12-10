@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\SupplierRelation;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 获取供货商列表。 */
+/**
+ * Name 获取供货商列表
+ * Class GetSupplierList.
+ */
 final class GetSupplierList extends RpcRequest
 {
     protected string $url = '/channels/ec/supplier/relation/get_supplier_list';

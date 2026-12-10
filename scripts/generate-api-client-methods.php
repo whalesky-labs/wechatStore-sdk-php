@@ -81,7 +81,7 @@ foreach ($classes as $api) {
     $method = strtoupper((string) ($api['method'] ?? 'POST'));
     $title = (string) ($api['title'] ?? '');
     $contentType = str_contains($url, '/upload') ? 'multipart/form-data' : 'application/json';
-    $classOutput = "<?php\n\ndeclare(strict_types=1);\n/**\n * This file is part of WeChat Shop SDK for PHP.\n *\n * @link     https://github.com/whalesky-labs/wechatStore-sdk-php\n * @document https://developers.weixin.qq.com/doc/store/shop/dev_before/guide.html\n * @contact  westng\n * @license  MIT\n */\n\nnamespace WechatStoreSdk\\Api\\{$category};\n\nuse WechatStoreSdk\\Client\\RpcRequest;\n\n/** {$title}。 */\nfinal class {$operation} extends RpcRequest\n{\n    protected string \$url = '{$url}';\n\n    protected string \$method = '{$method}';\n\n    protected string \$content_type = '{$contentType}';\n}\n";
+    $classOutput = "<?php\n\ndeclare(strict_types=1);\n/**\n * This file is part of WeChat Shop SDK for PHP.\n *\n * @link     https://github.com/whalesky-labs/wechatStore-sdk-php\n * @document https://developers.weixin.qq.com/doc/store/shop/dev_before/guide.html\n * @contact  westng\n * @license  MIT\n */\n\nnamespace WechatStoreSdk\\Api\\{$category};\n\nuse WechatStoreSdk\\Client\\RpcRequest;\n\n/**\n * Name {$title}\n * Class {$operation}.\n */\nfinal class {$operation} extends RpcRequest\n{\n    protected string \$url = '{$url}';\n\n    protected string \$method = '{$method}';\n\n    protected string \$content_type = '{$contentType}';\n}\n";
     if (file_put_contents($path, $classOutput) === false) {
         throw new RuntimeException(sprintf('Could not write API definition to [%s].', $path));
     }

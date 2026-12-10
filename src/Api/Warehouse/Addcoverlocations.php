@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\Warehouse;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 批量增加覆盖区域。 */
+/**
+ * Name 批量增加覆盖区域
+ * Class Addcoverlocations.
+ */
 final class Addcoverlocations extends RpcRequest
 {
     protected string $url = '/channels/ec/warehouse/coverlocations/add';

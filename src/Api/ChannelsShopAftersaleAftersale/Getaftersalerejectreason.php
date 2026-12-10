@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ChannelsShopAftersaleAftersale;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 获取拒绝售后原因。 */
+/**
+ * Name 获取拒绝售后原因
+ * Class Getaftersalerejectreason.
+ */
 final class Getaftersalerejectreason extends RpcRequest
 {
     protected string $url = '/channels/ec/aftersale/rejectreason/get';

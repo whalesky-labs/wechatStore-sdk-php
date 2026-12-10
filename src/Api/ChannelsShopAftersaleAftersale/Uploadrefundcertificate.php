@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ChannelsShopAftersaleAftersale;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 上传退款凭证。 */
+/**
+ * Name 上传退款凭证
+ * Class Uploadrefundcertificate.
+ */
 final class Uploadrefundcertificate extends RpcRequest
 {
     protected string $url = '/channels/ec/aftersale/uploadrefundcertificate';

@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ChannelsShopAftersaleAftersale;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 商家处理极速换货用户退货。 */
+/**
+ * Name 商家处理极速换货用户退货
+ * Class Handlefastexchangereceipt.
+ */
 final class Handlefastexchangereceipt extends RpcRequest
 {
     protected string $url = '/channels/ec/aftersale/handlefastexchangereceipt';

@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ChannelsShopOrder;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 提交发货协商申请。 */
+/**
+ * Name 提交发货协商申请
+ * Class Submitdeliverynegotiation.
+ */
 final class Submitdeliverynegotiation extends RpcRequest
 {
     protected string $url = '/channels/ec/order/deliverynegotiation/submit';

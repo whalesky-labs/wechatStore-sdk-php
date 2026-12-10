@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ChannelsShopProductShop;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 获取商品二维码。 */
+/**
+ * Name 获取商品二维码
+ * Class Getproductqrcode.
+ */
 final class Getproductqrcode extends RpcRequest
 {
     protected string $url = '/channels/ec/product/qrcode/get';

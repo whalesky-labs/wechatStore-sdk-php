@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\SupplierOrder;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 取消分配代发单。 */
+/**
+ * Name 取消分配代发单
+ * Class DropshipCancel.
+ */
 final class DropshipCancel extends RpcRequest
 {
     protected string $url = '/channels/ec/order/dropship/cancel';

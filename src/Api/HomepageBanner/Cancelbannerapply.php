@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\HomepageBanner;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 撤销精选展示位申请。 */
+/**
+ * Name 撤销精选展示位申请
+ * Class Cancelbannerapply.
+ */
 final class Cancelbannerapply extends RpcRequest
 {
     protected string $url = '/channels/ec/basics/homepage/banner/apply/cancel';

@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ApimgntResource;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 上传图片。 */
+/**
+ * Name 上传图片
+ * Class ImgUpload.
+ */
 final class ImgUpload extends RpcRequest
 {
     protected string $url = '/shop/ec/basics/img/upload';

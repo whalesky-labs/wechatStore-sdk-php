@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\LeagueItem;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 更新联盟推广计划信息。 */
+/**
+ * Name 更新联盟推广计划信息
+ * Class Upditem.
+ */
 final class Upditem extends RpcRequest
 {
     protected string $url = '/channels/ec/league/item/upd';

@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ChannelsShopCategory;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 申请类目。 */
+/**
+ * Name 申请类目
+ * Class Addcategory.
+ */
 final class Addcategory extends RpcRequest
 {
     protected string $url = '/channels/ec/category/add';

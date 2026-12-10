@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\Compass;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 获取授权视频号列表。 */
+/**
+ * Name 获取授权视频号列表
+ * Class Getshopfinderauthorizationlist.
+ */
 final class Getshopfinderauthorizationlist extends RpcRequest
 {
     protected string $url = '/channels/ec/compass/shop/finder/authorization/list/get';

@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ChannelsShopProductShop;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 站内外商品属性映射。 */
+/**
+ * Name 站内外商品属性映射
+ * Class Externalproductmapping.
+ */
 final class Externalproductmapping extends RpcRequest
 {
     protected string $url = '/channels/ec/product/externalproductmapping';

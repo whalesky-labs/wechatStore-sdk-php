@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ChannelsShopOrder;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 获取短信验证码。 */
+/**
+ * Name 获取短信验证码
+ * Class Privatenumbersendverifycode.
+ */
 final class Privatenumbersendverifycode extends RpcRequest
 {
     protected string $url = '/channels/ec/merchant/privatenumber/sendverifycode';

@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ChannelsShopOrder;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 获取所有待发货前更换sku待处理请求。 */
+/**
+ * Name 获取所有待发货前更换sku待处理请求
+ * Class Getpreshipmentchangeskuwaithandlelist.
+ */
 final class Getpreshipmentchangeskuwaithandlelist extends RpcRequest
 {
     protected string $url = '/channels/ec/order/preshipmentchangesku/get';

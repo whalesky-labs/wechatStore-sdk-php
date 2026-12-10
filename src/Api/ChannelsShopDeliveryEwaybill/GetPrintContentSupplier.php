@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ChannelsShopDeliveryEwaybill;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 获取打印报文。 */
+/**
+ * Name 获取打印报文
+ * Class GetPrintContentSupplier.
+ */
 final class GetPrintContentSupplier extends RpcRequest
 {
     protected string $url = '/channels/ec/logistics/ewaybill/biz/print/get';

@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\MiniandstoreCooperationGift;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 查询小店礼物活动列表。 */
+/**
+ * Name 查询小店礼物活动列表
+ * Class ListPresentActivity.
+ */
 final class ListPresentActivity extends RpcRequest
 {
     protected string $url = '/channels/ec/b2c/activity/list/promoter/get';

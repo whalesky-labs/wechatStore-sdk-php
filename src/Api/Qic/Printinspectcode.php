@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\Qic;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 打印质检码。 */
+/**
+ * Name 打印质检码
+ * Class Printinspectcode.
+ */
 final class Printinspectcode extends RpcRequest
 {
     protected string $url = '/channels/ec/qic/inspect/code/print';

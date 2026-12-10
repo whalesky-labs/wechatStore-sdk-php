@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\Compass;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 获取商品列表。 */
+/**
+ * Name 获取商品列表
+ * Class Getshopproductlist.
+ */
 final class Getshopproductlist extends RpcRequest
 {
     protected string $url = '/channels/ec/compass/shop/product/list/get';

@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ChannelsShopDeliveryEwaybill;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 删除面单模版。 */
+/**
+ * Name 删除面单模版
+ * Class EwaybillDeltemplate.
+ */
 final class EwaybillDeltemplate extends RpcRequest
 {
     protected string $url = '/channels/ec/logistics/ewaybill/biz/template/delete';

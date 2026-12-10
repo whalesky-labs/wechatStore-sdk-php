@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\MiniandstoreCooperationGift;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 查询礼物订单列表。 */
+/**
+ * Name 查询礼物订单列表
+ * Class GetPresentList.
+ */
 final class GetPresentList extends RpcRequest
 {
     protected string $url = '/channels/ec/order/presentlist/get';

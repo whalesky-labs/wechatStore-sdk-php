@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ChannelsShopProductShop;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 下架商品。 */
+/**
+ * Name 下架商品
+ * Class Delistingproduct.
+ */
 final class Delistingproduct extends RpcRequest
 {
     protected string $url = '/channels/ec/product/delisting';

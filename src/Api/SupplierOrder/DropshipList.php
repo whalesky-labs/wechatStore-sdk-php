@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\SupplierOrder;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 拉取代发单列表。 */
+/**
+ * Name 拉取代发单列表
+ * Class DropshipList.
+ */
 final class DropshipList extends RpcRequest
 {
     protected string $url = '/channels/ec/order/dropship/list';

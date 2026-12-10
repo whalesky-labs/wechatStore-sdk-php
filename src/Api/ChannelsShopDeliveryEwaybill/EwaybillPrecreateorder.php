@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ChannelsShopDeliveryEwaybill;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 电子面单预取号。 */
+/**
+ * Name 电子面单预取号
+ * Class EwaybillPrecreateorder.
+ */
 final class EwaybillPrecreateorder extends RpcRequest
 {
     protected string $url = '/channels/ec/logistics/ewaybill/biz/order/precreate';

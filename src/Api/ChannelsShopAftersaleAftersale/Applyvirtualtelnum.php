@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ChannelsShopAftersaleAftersale;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 售后单兑换虚拟号。 */
+/**
+ * Name 售后单兑换虚拟号
+ * Class Applyvirtualtelnum.
+ */
 final class Applyvirtualtelnum extends RpcRequest
 {
     protected string $url = '/channels/ec/aftersale/applyvirtualtelnum';

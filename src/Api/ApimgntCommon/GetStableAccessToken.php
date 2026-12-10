@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ApimgntCommon;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 获取稳定版接口调用凭据。 */
+/**
+ * Name 获取稳定版接口调用凭据
+ * Class GetStableAccessToken.
+ */
 final class GetStableAccessToken extends RpcRequest
 {
     protected string $url = '/cgi-bin/stable_token';

@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ChannelsShopOrder;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 礼物订单新增备注信息。 */
+/**
+ * Name 礼物订单新增备注信息
+ * Class Presentnote.
+ */
 final class Presentnote extends RpcRequest
 {
     protected string $url = '/channels/ec/order/presentnote/add';

@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ChannelsShopOrder;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 修改订单价格。 */
+/**
+ * Name 修改订单价格
+ * Class Changeorderprice.
+ */
 final class Changeorderprice extends RpcRequest
 {
     protected string $url = '/channels/ec/order/price/update';

@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\FundsBank;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 搜索银行列表。 */
+/**
+ * Name 搜索银行列表
+ * Class Ecgetbanklist.
+ */
 final class Ecgetbanklist extends RpcRequest
 {
     protected string $url = '/shop/funds/getbanklist';

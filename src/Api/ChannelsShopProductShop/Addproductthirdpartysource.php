@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ChannelsShopProductShop;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 新增第三方货源信息。 */
+/**
+ * Name 新增第三方货源信息
+ * Class Addproductthirdpartysource.
+ */
 final class Addproductthirdpartysource extends RpcRequest
 {
     protected string $url = '/channels/ec/product/addproductthirdpartysource';

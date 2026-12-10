@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ApimgntCommon;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 获取接口调用凭据。 */
+/**
+ * Name 获取接口调用凭据
+ * Class GetAccessToken.
+ */
 final class GetAccessToken extends RpcRequest
 {
     protected string $url = '/cgi-bin/token';

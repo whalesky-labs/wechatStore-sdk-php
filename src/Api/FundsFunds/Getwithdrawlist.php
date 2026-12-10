@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\FundsFunds;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 获取提现记录列表。 */
+/**
+ * Name 获取提现记录列表
+ * Class Getwithdrawlist.
+ */
 final class Getwithdrawlist extends RpcRequest
 {
     protected string $url = '/channels/ec/funds/getwithdrawlist';

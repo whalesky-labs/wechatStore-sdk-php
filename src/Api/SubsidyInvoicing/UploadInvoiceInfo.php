@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\SubsidyInvoicing;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 上传国补订单发票信息。 */
+/**
+ * Name 上传国补订单发票信息
+ * Class UploadInvoiceInfo.
+ */
 final class UploadInvoiceInfo extends RpcRequest
 {
     protected string $url = '/channels/ec/subsidy/upload_invoice_info';

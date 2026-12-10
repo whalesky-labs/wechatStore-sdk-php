@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\HomepageBanner;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 查询精选展示位。 */
+/**
+ * Name 查询精选展示位
+ * Class Getbanner.
+ */
 final class Getbanner extends RpcRequest
 {
     protected string $url = '/channels/ec/basics/homepage/banner/get';

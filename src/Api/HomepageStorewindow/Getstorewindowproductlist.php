@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\HomepageStorewindow;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 获取主页展示商品列表。 */
+/**
+ * Name 获取主页展示商品列表
+ * Class Getstorewindowproductlist.
+ */
 final class Getstorewindowproductlist extends RpcRequest
 {
     protected string $url = '/channels/ec/store/window/product/list/get';

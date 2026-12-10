@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ChannelsShopProductStock;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 获取库存流水。 */
+/**
+ * Name 获取库存流水
+ * Class Getstockflow.
+ */
 final class Getstockflow extends RpcRequest
 {
     protected string $url = '/channels/ec/product/stock/getflow';

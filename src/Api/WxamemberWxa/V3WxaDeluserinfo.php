@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\WxamemberWxa;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 删除小程序会员信息。 */
+/**
+ * Name 删除小程序会员信息
+ * Class V3WxaDeluserinfo.
+ */
 final class V3WxaDeluserinfo extends RpcRequest
 {
     protected string $url = '/wxa/vip/user/info/delete';

@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\FavoriteShopfavorite;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 获取店铺收藏的人数。 */
+/**
+ * Name 获取店铺收藏的人数
+ * Class GetFavoritesCount.
+ */
 final class GetFavoritesCount extends RpcRequest
 {
     protected string $url = '/channels/ec/favorites/count/get';

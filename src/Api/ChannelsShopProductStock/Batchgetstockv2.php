@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ChannelsShopProductStock;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 批量获取商品全量库存。 */
+/**
+ * Name 批量获取商品全量库存
+ * Class Batchgetstockv2.
+ */
 final class Batchgetstockv2 extends RpcRequest
 {
     protected string $url = '/channels/ec/product/stock/batchgetv2';

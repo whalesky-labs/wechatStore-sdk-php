@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ApimgntResource;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 上传视频数据分块。 */
+/**
+ * Name 上传视频数据分块
+ * Class VideoUploadpart.
+ */
 final class VideoUploadpart extends RpcRequest
 {
     protected string $url = '/shop/ec/basics/video/uploadpart';

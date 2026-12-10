@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\FundsBank;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 查询城市列表。 */
+/**
+ * Name 查询城市列表
+ * Class Ecgetcity.
+ */
 final class Ecgetcity extends RpcRequest
 {
     protected string $url = '/shop/funds/getcity';

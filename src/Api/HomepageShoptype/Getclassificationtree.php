@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\HomepageShoptype;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 获取在店铺主页展示的商品分类。 */
+/**
+ * Name 获取在店铺主页展示的商品分类
+ * Class Getclassificationtree.
+ */
 final class Getclassificationtree extends RpcRequest
 {
     protected string $url = '/channels/ec/store/classification/tree/get';

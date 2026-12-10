@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ChannelsShopAftersaleGuarantee;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 商家同意保障单申请。 */
+/**
+ * Name 商家同意保障单申请
+ * Class Merchantacceptguarantee.
+ */
 final class Merchantacceptguarantee extends RpcRequest
 {
     protected string $url = '/channels/ec/aftersale/merchantacceptguarantee';

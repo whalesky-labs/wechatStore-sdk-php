@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\CategoryRule;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 获取发货方式类目规则。 */
+/**
+ * Name 获取发货方式类目规则
+ * Class GetDeliveryMethodCategoryRule.
+ */
 final class GetDeliveryMethodCategoryRule extends RpcRequest
 {
     protected string $url = '/shop/ec/category/getcategoryrule';

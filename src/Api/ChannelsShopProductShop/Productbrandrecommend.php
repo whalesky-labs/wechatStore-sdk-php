@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ChannelsShopProductShop;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 商品品牌推荐。 */
+/**
+ * Name 商品品牌推荐
+ * Class Productbrandrecommend.
+ */
 final class Productbrandrecommend extends RpcRequest
 {
     protected string $url = '/channels/ec/product/productbrandrecommend';

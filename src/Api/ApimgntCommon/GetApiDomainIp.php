@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ApimgntCommon;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 获取微信API服务器IP。 */
+/**
+ * Name 获取微信API服务器IP
+ * Class GetApiDomainIp.
+ */
 final class GetApiDomainIp extends RpcRequest
 {
     protected string $url = '/cgi-bin/get_api_domain_ip';

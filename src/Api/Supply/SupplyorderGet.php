@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\Supply;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 查询供货单详情。 */
+/**
+ * Name 查询供货单详情
+ * Class SupplyorderGet.
+ */
 final class SupplyorderGet extends RpcRequest
 {
     protected string $url = '/channels/ec/order/supplyorder/get';

@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\Warehouse;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 查询区域仓库列表。 */
+/**
+ * Name 查询区域仓库列表
+ * Class Getwarehouselist.
+ */
 final class Getwarehouselist extends RpcRequest
 {
     protected string $url = '/channels/ec/warehouse/list/get';

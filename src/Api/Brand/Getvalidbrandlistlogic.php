@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\Brand;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 获取生效中的品牌资质列表。 */
+/**
+ * Name 获取生效中的品牌资质列表
+ * Class Getvalidbrandlistlogic.
+ */
 final class Getvalidbrandlistlogic extends RpcRequest
 {
     protected string $url = '/channels/ec/brand/valid/list/get';

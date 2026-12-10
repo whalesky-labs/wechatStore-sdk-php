@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\Warehouse;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 修改区域仓库详情。 */
+/**
+ * Name 修改区域仓库详情
+ * Class Updatewarehousedetail.
+ */
 final class Updatewarehousedetail extends RpcRequest
 {
     protected string $url = '/channels/ec/warehouse/detail/update';

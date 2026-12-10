@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\LeaguePromoter;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 获取带货者详情信息。 */
+/**
+ * Name 获取带货者详情信息
+ * Class Getpromoter.
+ */
 final class Getpromoter extends RpcRequest
 {
     protected string $url = '/channels/ec/league/promoter/get';

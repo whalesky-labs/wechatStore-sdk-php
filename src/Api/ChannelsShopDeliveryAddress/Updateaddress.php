@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ChannelsShopDeliveryAddress;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 更新地址。 */
+/**
+ * Name 更新地址
+ * Class Updateaddress.
+ */
 final class Updateaddress extends RpcRequest
 {
     protected string $url = '/channels/ec/merchant/address/update';

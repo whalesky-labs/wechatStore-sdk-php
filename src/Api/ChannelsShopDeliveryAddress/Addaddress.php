@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ChannelsShopDeliveryAddress;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 添加地址。 */
+/**
+ * Name 添加地址
+ * Class Addaddress.
+ */
 final class Addaddress extends RpcRequest
 {
     protected string $url = '/channels/ec/merchant/address/add';

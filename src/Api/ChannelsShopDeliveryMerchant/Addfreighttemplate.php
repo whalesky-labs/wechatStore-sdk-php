@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ChannelsShopDeliveryMerchant;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 增加运费模版。 */
+/**
+ * Name 增加运费模版
+ * Class Addfreighttemplate.
+ */
 final class Addfreighttemplate extends RpcRequest
 {
     protected string $url = '/channels/ec/merchant/addfreighttemplate';

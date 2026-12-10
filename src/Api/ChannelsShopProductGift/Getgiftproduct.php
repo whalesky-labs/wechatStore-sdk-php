@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ChannelsShopProductGift;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 获取赠品。 */
+/**
+ * Name 获取赠品
+ * Class Getgiftproduct.
+ */
 final class Getgiftproduct extends RpcRequest
 {
     protected string $url = '/channels/ec/product/gift/get';

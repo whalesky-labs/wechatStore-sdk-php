@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ChannelsShopOrder;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 上传生鲜质检信息。 */
+/**
+ * Name 上传生鲜质检信息
+ * Class Submitfreshinspectinfo.
+ */
 final class Submitfreshinspectinfo extends RpcRequest
 {
     protected string $url = '/channels/ec/order/freshinspect/submit';

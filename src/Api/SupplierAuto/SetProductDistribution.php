@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\SupplierAuto;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 设置按商品自动分配。 */
+/**
+ * Name 设置按商品自动分配
+ * Class SetProductDistribution.
+ */
 final class SetProductDistribution extends RpcRequest
 {
     protected string $url = '/channels/ec/supplier/relation/set_product_distribute';

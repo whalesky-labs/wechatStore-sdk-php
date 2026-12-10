@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ChannelsShopDeliveryEwaybill;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 修改当面激活服务核验码。 */
+/**
+ * Name 修改当面激活服务核验码
+ * Class EwaybillUpdateCollectionInfo.
+ */
 final class EwaybillUpdateCollectionInfo extends RpcRequest
 {
     protected string $url = '/channels/ec/logistics/ewaybill/collection/update';

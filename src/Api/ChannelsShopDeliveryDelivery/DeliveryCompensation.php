@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ChannelsShopDeliveryDelivery;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 订单补发货。 */
+/**
+ * Name 订单补发货
+ * Class DeliveryCompensation.
+ */
 final class DeliveryCompensation extends RpcRequest
 {
     protected string $url = '/channels/ec/order/delivery/compensation';

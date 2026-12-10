@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\WxamemberWxa;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 获取小程序已关联小店列表。 */
+/**
+ * Name 获取小程序已关联小店列表
+ * Class V3WxaGetshoplist.
+ */
 final class V3WxaGetshoplist extends RpcRequest
 {
     protected string $url = '/wxa/vip/shop/list/get';

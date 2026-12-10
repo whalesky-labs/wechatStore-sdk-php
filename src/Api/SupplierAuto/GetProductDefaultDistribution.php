@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\SupplierAuto;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 获取商品对应的自动分配供货商。 */
+/**
+ * Name 获取商品对应的自动分配供货商
+ * Class GetProductDefaultDistribution.
+ */
 final class GetProductDefaultDistribution extends RpcRequest
 {
     protected string $url = '/channels/ec/supplier/relation/get_product_default_distribute';

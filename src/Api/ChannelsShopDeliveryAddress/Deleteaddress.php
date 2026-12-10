@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ChannelsShopDeliveryAddress;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 删除地址。 */
+/**
+ * Name 删除地址
+ * Class Deleteaddress.
+ */
 final class Deleteaddress extends RpcRequest
 {
     protected string $url = '/channels/ec/merchant/address/delete';

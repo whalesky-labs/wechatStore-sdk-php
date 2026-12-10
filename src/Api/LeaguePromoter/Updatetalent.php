@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\LeaguePromoter;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 编辑带货者。 */
+/**
+ * Name 编辑带货者
+ * Class Updatetalent.
+ */
 final class Updatetalent extends RpcRequest
 {
     protected string $url = '/channels/ec/league/talent/update';

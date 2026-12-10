@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\Warehouse;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 获取指定地址下区域仓库的优先级。 */
+/**
+ * Name 获取指定地址下区域仓库的优先级
+ * Class Getaddressprioritysort.
+ */
 final class Getaddressprioritysort extends RpcRequest
 {
     protected string $url = '/channels/ec/warehouse/address/prioritysort/get';

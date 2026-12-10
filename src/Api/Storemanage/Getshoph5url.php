@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\Storemanage;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 获取店铺H5链接。 */
+/**
+ * Name 获取店铺H5链接
+ * Class Getshoph5url.
+ */
 final class Getshoph5url extends RpcRequest
 {
     protected string $url = '/channels/ec/basics/shop/h5url/get';

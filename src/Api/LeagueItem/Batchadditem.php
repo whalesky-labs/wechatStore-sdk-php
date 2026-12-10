@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\LeagueItem;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 批量新增联盟商品。 */
+/**
+ * Name 批量新增联盟商品
+ * Class Batchadditem.
+ */
 final class Batchadditem extends RpcRequest
 {
     protected string $url = '/channels/ec/league/item/batchadd';

@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ApimgntCommon;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 查询API调用额度。 */
+/**
+ * Name 查询API调用额度
+ * Class GetApiQuota.
+ */
 final class GetApiQuota extends RpcRequest
 {
     protected string $url = '/cgi-bin/openapi/quota/get';

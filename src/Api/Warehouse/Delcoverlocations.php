@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\Warehouse;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 批量删除覆盖区域。 */
+/**
+ * Name 批量删除覆盖区域
+ * Class Delcoverlocations.
+ */
 final class Delcoverlocations extends RpcRequest
 {
     protected string $url = '/channels/ec/warehouse/coverlocations/del';

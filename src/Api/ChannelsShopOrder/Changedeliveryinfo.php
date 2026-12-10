@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ChannelsShopOrder;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 修改物流信息。 */
+/**
+ * Name 修改物流信息
+ * Class Changedeliveryinfo.
+ */
 final class Changedeliveryinfo extends RpcRequest
 {
     protected string $url = '/channels/ec/order/deliveryinfo/update';

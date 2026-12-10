@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\SupplierRelation;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 申请关联供货商。 */
+/**
+ * Name 申请关联供货商
+ * Class InviteSupplier.
+ */
 final class InviteSupplier extends RpcRequest
 {
     protected string $url = '/channels/ec/supplier/relation/invite_supplier';

@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\WxamemberWxa;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 新增小程序会员信息。 */
+/**
+ * Name 新增小程序会员信息
+ * Class V3WxaAdduserinfo.
+ */
 final class V3WxaAdduserinfo extends RpcRequest
 {
     protected string $url = '/wxa/vip/user/info/add';

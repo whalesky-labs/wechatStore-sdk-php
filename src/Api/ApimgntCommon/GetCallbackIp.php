@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ApimgntCommon;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 获取微信推送服务器IP。 */
+/**
+ * Name 获取微信推送服务器IP
+ * Class GetCallbackIp.
+ */
 final class GetCallbackIp extends RpcRequest
 {
     protected string $url = '/cgi-bin/getcallbackip';

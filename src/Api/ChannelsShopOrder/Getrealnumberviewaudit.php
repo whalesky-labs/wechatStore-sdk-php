@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ChannelsShopOrder;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 查看订单真实号审核状态。 */
+/**
+ * Name 查看订单真实号审核状态
+ * Class Getrealnumberviewaudit.
+ */
 final class Getrealnumberviewaudit extends RpcRequest
 {
     protected string $url = '/channels/ec/order/realnumberviewaudit/get';

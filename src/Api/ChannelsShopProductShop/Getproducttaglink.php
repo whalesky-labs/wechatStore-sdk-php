@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ChannelsShopProductShop;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 获取商品口令。 */
+/**
+ * Name 获取商品口令
+ * Class Getproducttaglink.
+ */
 final class Getproducttaglink extends RpcRequest
 {
     protected string $url = '/channels/ec/product/taglink/get';

@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ChannelsShopProductShop;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 取消商品开售。 */
+/**
+ * Name 取消商品开售
+ * Class Canceltimingsale.
+ */
 final class Canceltimingsale extends RpcRequest
 {
     protected string $url = '/channels/ec/product/canceltimingsale';

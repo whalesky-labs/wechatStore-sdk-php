@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\Vip;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 获取用户积分流水。 */
+/**
+ * Name 获取用户积分流水
+ * Class Getuserscoreflowrecord.
+ */
 final class Getuserscoreflowrecord extends RpcRequest
 {
     protected string $url = '/channels/ec/vip/user/score/flowrecord/get';

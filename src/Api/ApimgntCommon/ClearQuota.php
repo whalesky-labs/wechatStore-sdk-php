@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ApimgntCommon;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 重置API调用次数。 */
+/**
+ * Name 重置API调用次数
+ * Class ClearQuota.
+ */
 final class ClearQuota extends RpcRequest
 {
     protected string $url = '/cgi-bin/clear_quota';

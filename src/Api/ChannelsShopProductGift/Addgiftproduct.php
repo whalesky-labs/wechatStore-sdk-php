@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ChannelsShopProductGift;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 添加非卖商品。 */
+/**
+ * Name 添加非卖商品
+ * Class Addgiftproduct.
+ */
 final class Addgiftproduct extends RpcRequest
 {
     protected string $url = '/channels/ec/product/gift/add';

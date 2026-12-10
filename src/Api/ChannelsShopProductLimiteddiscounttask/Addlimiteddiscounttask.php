@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ChannelsShopProductLimiteddiscounttask;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 添加限时抢购任务。 */
+/**
+ * Name 添加限时抢购任务
+ * Class Addlimiteddiscounttask.
+ */
 final class Addlimiteddiscounttask extends RpcRequest
 {
     protected string $url = '/channels/ec/product/limiteddiscounttask/add';

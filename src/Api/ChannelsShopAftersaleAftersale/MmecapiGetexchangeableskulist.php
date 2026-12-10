@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ChannelsShopAftersaleAftersale;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 查询可换货列表。 */
+/**
+ * Name 查询可换货列表
+ * Class MmecapiGetexchangeableskulist.
+ */
 final class MmecapiGetexchangeableskulist extends RpcRequest
 {
     protected string $url = '/channels/ec/aftersale/getexchangeableskulist';

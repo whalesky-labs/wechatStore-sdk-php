@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ChannelsShopDeliveryMerchant;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 获取运费模板列表。 */
+/**
+ * Name 获取运费模板列表
+ * Class Getfreighttemplatelist.
+ */
 final class Getfreighttemplatelist extends RpcRequest
 {
     protected string $url = '/channels/ec/merchant/getfreighttemplatelist';

@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\Coupon;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 更新优惠券内容。 */
+/**
+ * Name 更新优惠券内容
+ * Class Updatecoupon.
+ */
 final class Updatecoupon extends RpcRequest
 {
     protected string $url = '/channels/ec/coupon/update';

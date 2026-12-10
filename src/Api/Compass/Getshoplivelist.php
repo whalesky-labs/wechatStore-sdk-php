@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\Compass;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 获取店铺开播列表。 */
+/**
+ * Name 获取店铺开播列表
+ * Class Getshoplivelist.
+ */
 final class Getshoplivelist extends RpcRequest
 {
     protected string $url = '/channels/ec/compass/shop/live/list/get';

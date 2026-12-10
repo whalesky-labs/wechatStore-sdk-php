@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ChannelsShopOrder;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 同意用户修改收货地址申请。 */
+/**
+ * Name 同意用户修改收货地址申请
+ * Class Acceptorderaddressmodifyapply.
+ */
 final class Acceptorderaddressmodifyapply extends RpcRequest
 {
     protected string $url = '/channels/ec/order/addressmodify/accept';

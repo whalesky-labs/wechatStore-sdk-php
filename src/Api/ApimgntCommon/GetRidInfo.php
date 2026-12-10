@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ApimgntCommon;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 查询rid信息。 */
+/**
+ * Name 查询rid信息
+ * Class GetRidInfo.
+ */
 final class GetRidInfo extends RpcRequest
 {
     protected string $url = '/cgi-bin/openapi/rid/get';

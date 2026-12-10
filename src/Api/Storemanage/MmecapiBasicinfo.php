@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\Storemanage;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 获取店铺基本信息。 */
+/**
+ * Name 获取店铺基本信息
+ * Class MmecapiBasicinfo.
+ */
 final class MmecapiBasicinfo extends RpcRequest
 {
     protected string $url = '/channels/ec/basics/info/get';

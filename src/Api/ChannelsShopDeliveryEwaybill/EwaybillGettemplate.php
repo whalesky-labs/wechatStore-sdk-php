@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ChannelsShopDeliveryEwaybill;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 获取面单模板信息。 */
+/**
+ * Name 获取面单模板信息
+ * Class EwaybillGettemplate.
+ */
 final class EwaybillGettemplate extends RpcRequest
 {
     protected string $url = '/channels/ec/logistics/ewaybill/biz/template/get';

@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\LeaguePromoter;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 获取带货者商品数据列表。 */
+/**
+ * Name 获取带货者商品数据列表
+ * Class Gettalentproductdata.
+ */
 final class Gettalentproductdata extends RpcRequest
 {
     protected string $url = '/channels/ec/league/talent/getproductdatalist';

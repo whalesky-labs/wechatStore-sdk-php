@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ChannelsShopProductLimiteddiscounttask;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 删除限时抢购任务。 */
+/**
+ * Name 删除限时抢购任务
+ * Class Deletelimiteddiscounttask.
+ */
 final class Deletelimiteddiscounttask extends RpcRequest
 {
     protected string $url = '/channels/ec/product/limiteddiscounttask/delete';

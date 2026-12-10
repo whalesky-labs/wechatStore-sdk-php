@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ChannelsShopDeliveryEwaybill;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 电子面单子件追加。 */
+/**
+ * Name 电子面单子件追加
+ * Class EwaybillAddsuborder.
+ */
 final class EwaybillAddsuborder extends RpcRequest
 {
     protected string $url = '/channels/ec/logistics/ewaybill/biz/order/addsuborder';

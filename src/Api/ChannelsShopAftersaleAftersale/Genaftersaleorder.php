@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ChannelsShopAftersaleAftersale;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 代用户发起售后。 */
+/**
+ * Name 代用户发起售后
+ * Class Genaftersaleorder.
+ */
 final class Genaftersaleorder extends RpcRequest
 {
     protected string $url = '/channels/ec/aftersale/genaftersaleorder';

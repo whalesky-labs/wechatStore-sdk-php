@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ChannelsShopOrder;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 申请查看订单真实号码。 */
+/**
+ * Name 申请查看订单真实号码
+ * Class Applyrealnumber.
+ */
 final class Applyrealnumber extends RpcRequest
 {
     protected string $url = '/channels/ec/order/realnumber/apply';

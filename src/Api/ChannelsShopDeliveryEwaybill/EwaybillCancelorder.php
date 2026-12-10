@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ChannelsShopDeliveryEwaybill;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 电子面单取消下单。 */
+/**
+ * Name 电子面单取消下单
+ * Class EwaybillCancelorder.
+ */
 final class EwaybillCancelorder extends RpcRequest
 {
     protected string $url = '/channels/ec/logistics/ewaybill/biz/order/cancel';

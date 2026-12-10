@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\FundsFunds;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 修改结算账户。 */
+/**
+ * Name 修改结算账户
+ * Class Setbankacct.
+ */
 final class Setbankacct extends RpcRequest
 {
     protected string $url = '/channels/ec/funds/setbankacct';

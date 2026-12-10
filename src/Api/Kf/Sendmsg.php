@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\Kf;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 发送消息。 */
+/**
+ * Name 发送消息
+ * Class Sendmsg.
+ */
 final class Sendmsg extends RpcRequest
 {
     protected string $url = '/channels/ec/commkf/sendmsg';

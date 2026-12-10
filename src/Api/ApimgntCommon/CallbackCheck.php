@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ApimgntCommon;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 网络通信检测。 */
+/**
+ * Name 网络通信检测
+ * Class CallbackCheck.
+ */
 final class CallbackCheck extends RpcRequest
 {
     protected string $url = '/cgi-bin/callback/check';

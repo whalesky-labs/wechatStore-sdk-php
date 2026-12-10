@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ChannelsShopOrder;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 解密订单中的详细收货信息。 */
+/**
+ * Name 解密订单中的详细收货信息
+ * Class Decodesensitiveinfo.
+ */
 final class Decodesensitiveinfo extends RpcRequest
 {
     protected string $url = '/channels/ec/order/sensitiveinfo/decode';

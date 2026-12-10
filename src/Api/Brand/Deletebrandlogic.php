@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\Brand;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 删除品牌资质。 */
+/**
+ * Name 删除品牌资质
+ * Class Deletebrandlogic.
+ */
 final class Deletebrandlogic extends RpcRequest
 {
     protected string $url = '/channels/ec/brand/delete';

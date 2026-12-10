@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\Brand;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 撤回品牌资质审核。 */
+/**
+ * Name 撤回品牌资质审核
+ * Class Cancelauditbrandlogic.
+ */
 final class Cancelauditbrandlogic extends RpcRequest
 {
     protected string $url = '/shop/ec/brand/audit/cancel';

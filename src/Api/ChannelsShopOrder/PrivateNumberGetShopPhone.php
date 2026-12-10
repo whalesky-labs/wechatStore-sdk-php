@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ChannelsShopOrder;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 获取小店手机号认证状态。 */
+/**
+ * Name 获取小店手机号认证状态
+ * Class PrivateNumberGetShopPhone.
+ */
 final class PrivateNumberGetShopPhone extends RpcRequest
 {
     protected string $url = '/channels/ec/merchant/privatenumber/getphone';

@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\LeagueItem;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 获取联盟推广计划详情。 */
+/**
+ * Name 获取联盟推广计划详情
+ * Class Getitem.
+ */
 final class Getitem extends RpcRequest
 {
     protected string $url = '/channels/ec/league/item/get';

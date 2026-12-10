@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ApimgntResource;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 获取上传后的视频临时URL。 */
+/**
+ * Name 获取上传后的视频临时URL
+ * Class VideoGetplayinfo.
+ */
 final class VideoGetplayinfo extends RpcRequest
 {
     protected string $url = '/shop/ec/basics/video/getplayinfo';

@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ChannelsShopOrder;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 同意待发货前更换sku请求。 */
+/**
+ * Name 同意待发货前更换sku请求
+ * Class Approvepreshipmentchangesku.
+ */
 final class Approvepreshipmentchangesku extends RpcRequest
 {
     protected string $url = '/channels/ec/order/preshipmentchangesku/approve';

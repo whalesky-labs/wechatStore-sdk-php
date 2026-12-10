@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ChannelsShopCategory;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 获取所有类目。 */
+/**
+ * Name 获取所有类目
+ * Class Getallcategory.
+ */
 final class Getallcategory extends RpcRequest
 {
     protected string $url = '/shop/ec/category/all';

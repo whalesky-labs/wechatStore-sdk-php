@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\Coupon;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 获取优惠券ID列表。 */
+/**
+ * Name 获取优惠券ID列表
+ * Class Getcouponlist.
+ */
 final class Getcouponlist extends RpcRequest
 {
     protected string $url = '/channels/ec/coupon/get_list';

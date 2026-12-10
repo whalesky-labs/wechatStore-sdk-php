@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\HomepageShoptype;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 获取分类关联的商品ID列表。 */
+/**
+ * Name 获取分类关联的商品ID列表
+ * Class GetClassificationProductList.
+ */
 final class GetClassificationProductList extends RpcRequest
 {
     protected string $url = '/channels/ec/store/classification/tree/product/get';

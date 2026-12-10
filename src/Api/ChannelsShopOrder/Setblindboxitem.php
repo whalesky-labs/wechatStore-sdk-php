@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ChannelsShopOrder;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 设置潮玩订单盲盒款式。 */
+/**
+ * Name 设置潮玩订单盲盒款式
+ * Class Setblindboxitem.
+ */
 final class Setblindboxitem extends RpcRequest
 {
     protected string $url = '/channels/ec/order/blindboxitem/set';

@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ChannelsShopDeliveryDelivery;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 获取快递公司列表。 */
+/**
+ * Name 获取快递公司列表
+ * Class Getdeliverycompanylistnew.
+ */
 final class Getdeliverycompanylistnew extends RpcRequest
 {
     protected string $url = '/channels/ec/order/deliverycompanylist/new/get';

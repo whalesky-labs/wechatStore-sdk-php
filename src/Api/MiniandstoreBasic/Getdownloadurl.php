@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\MiniandstoreBasic;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 获取文件下载链接。 */
+/**
+ * Name 获取文件下载链接
+ * Class Getdownloadurl.
+ */
 final class Getdownloadurl extends RpcRequest
 {
     protected string $url = '/channels/ec/open/get_download_url';

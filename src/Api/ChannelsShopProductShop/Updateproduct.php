@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ChannelsShopProductShop;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 更新商品。 */
+/**
+ * Name 更新商品
+ * Class Updateproduct.
+ */
 final class Updateproduct extends RpcRequest
 {
     protected string $url = '/channels/ec/product/update';

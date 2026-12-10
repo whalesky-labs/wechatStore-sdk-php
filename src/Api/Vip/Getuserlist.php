@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\Vip;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 获取用户列表。 */
+/**
+ * Name 获取用户列表
+ * Class Getuserlist.
+ */
 final class Getuserlist extends RpcRequest
 {
     protected string $url = '/channels/ec/vip/user/list/get';

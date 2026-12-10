@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ChannelsShopOrder;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 修改订单备注。 */
+/**
+ * Name 修改订单备注
+ * Class Changemerchantnotes.
+ */
 final class Changemerchantnotes extends RpcRequest
 {
     protected string $url = '/channels/ec/order/merchantnotes/update';

@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\Brand;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 更新品牌资质。 */
+/**
+ * Name 更新品牌资质
+ * Class Updatebrandlogic.
+ */
 final class Updatebrandlogic extends RpcRequest
 {
     protected string $url = '/channels/ec/brand/update';

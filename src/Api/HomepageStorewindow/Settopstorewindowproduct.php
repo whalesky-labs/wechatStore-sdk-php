@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\HomepageStorewindow;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 置顶小店主页商品。 */
+/**
+ * Name 置顶小店主页商品
+ * Class Settopstorewindowproduct.
+ */
 final class Settopstorewindowproduct extends RpcRequest
 {
     protected string $url = '/channels/ec/store/window/product/settop';

@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\FundsBank;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 查询支行列表。 */
+/**
+ * Name 查询支行列表
+ * Class Ecgetsubbranch.
+ */
 final class Ecgetsubbranch extends RpcRequest
 {
     protected string $url = '/shop/funds/getsubbranch';

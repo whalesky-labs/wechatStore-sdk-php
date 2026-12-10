@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\Compass;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 获取店铺人群数据。 */
+/**
+ * Name 获取店铺人群数据
+ * Class Getshopsaleprofiledata.
+ */
 final class Getshopsaleprofiledata extends RpcRequest
 {
     protected string $url = '/channels/ec/compass/shop/sale/profile/data/get';

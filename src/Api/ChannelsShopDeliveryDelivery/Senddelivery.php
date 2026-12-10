@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ChannelsShopDeliveryDelivery;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 订单发货。 */
+/**
+ * Name 订单发货
+ * Class Senddelivery.
+ */
 final class Senddelivery extends RpcRequest
 {
     protected string $url = '/channels/ec/order/delivery/send';

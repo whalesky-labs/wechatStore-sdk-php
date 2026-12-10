@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ApimgntResource;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 申请上传视频。 */
+/**
+ * Name 申请上传视频
+ * Class VideoInitupload.
+ */
 final class VideoInitupload extends RpcRequest
 {
     protected string $url = '/shop/ec/basics/video/initupload';

@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ChannelsShopProductGiftactivity;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 删除赠品活动。 */
+/**
+ * Name 删除赠品活动
+ * Class DeleteGiftActivity.
+ */
 final class DeleteGiftActivity extends RpcRequest
 {
     protected string $url = '/channels/ec/product/activity/del';

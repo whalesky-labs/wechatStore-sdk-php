@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\Kf;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 上传多媒体资源。 */
+/**
+ * Name 上传多媒体资源
+ * Class Cosupload.
+ */
 final class Cosupload extends RpcRequest
 {
     protected string $url = '/channels/ec/commkf/cosupload';

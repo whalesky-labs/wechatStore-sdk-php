@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ChannelsShopOrder;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 订单再次申请虚拟号。 */
+/**
+ * Name 订单再次申请虚拟号
+ * Class Applyvirtualnumberagain.
+ */
 final class Applyvirtualnumberagain extends RpcRequest
 {
     protected string $url = '/channels/ec/order/virtualnumber/applyagain';

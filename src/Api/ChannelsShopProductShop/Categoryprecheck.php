@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ChannelsShopProductShop;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 发品前校验。 */
+/**
+ * Name 发品前校验
+ * Class Categoryprecheck.
+ */
 final class Categoryprecheck extends RpcRequest
 {
     protected string $url = '/channels/ec/product/categoryprecheck';

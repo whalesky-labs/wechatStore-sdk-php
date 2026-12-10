@@ -14,7 +14,10 @@ namespace WechatStoreSdk\Api\ChannelsShopProductShop;
 
 use WechatStoreSdk\Client\RpcRequest;
 
-/** 获取商品H5短链。 */
+/**
+ * Name 获取商品H5短链
+ * Class Getproducth5url.
+ */
 final class Getproducth5url extends RpcRequest
 {
     protected string $url = '/channels/ec/product/h5url/get';
