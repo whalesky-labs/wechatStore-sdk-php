@@ -64,6 +64,8 @@ SDK 发布到 Packagist 后，项目可使用 `composer require whalesky-labs/we
 
 接口方法使用官方文档中的英文接口名。客户端为每个接口提供快捷方法，调用返回 `PendingRequest`，通过 `setParams()` 设置业务参数并使用 `send()` 发送请求。
 
+每个接口都有独立请求类，位于 `src/Api/` 下并继承 `WechatStoreSdk\Client\RpcRequest`。请求类声明接口路径、HTTP 方法和内容类型，客户端负责补全微信 API 域名并发送请求，使用者只需传入业务参数。
+
 ```php
 <?php
 

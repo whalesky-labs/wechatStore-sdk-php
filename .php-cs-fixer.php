@@ -91,6 +91,8 @@ return (new Config())
         Finder::create()
             ->exclude('vendor')
             ->exclude('.phpunit.cache')
+            ->exclude('src/Api')
+            ->exclude('src/Generated')
             ->in(__DIR__)
     )
     ->setUsingCache(false);

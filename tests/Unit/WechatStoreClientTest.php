@@ -94,6 +94,13 @@ final class WechatStoreClientTest extends TestCase
             self::assertNotEmpty($api['endpoint'] ?? null, $api['name'] . ' endpoint');
             self::assertNotEmpty($api['schemas'] ?? null, $api['name'] . ' request/response schema');
             self::assertTrue(method_exists($client, $api['name']), $api['name'] . ' generated method');
+            $requestClass = sprintf('WechatStoreSdk\Api\%s\%s', $api['category'], $api['operation']);
+            self::assertTrue(class_exists($requestClass), $api['name'] . ' request definition');
+            $request = new $requestClass();
+            self::assertSame(parse_url($api['endpoint'], PHP_URL_PATH), $request->getUrl());
+            self::assertSame($api['method'], $request->getMethod());
+            $expectedContentType = str_contains($request->getUrl(), '/upload') ? 'multipart/form-data' : 'application/json';
+            self::assertSame($expectedContentType, $request->getContentType());
         }
     }
 

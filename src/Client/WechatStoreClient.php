@@ -79,9 +79,17 @@ final class WechatStoreClient
     }
 
     /** @param array<string, mixed> $params */
-    public function call(string $apiName, array $params = []): array
+    public function call(string $apiName, array $params = [], ?string $requestClass = null): array
     {
         $api = $this->resolveApi($apiName);
+        if ($requestClass !== null) {
+            $request = new $requestClass();
+            if (! $request instanceof RpcRequest) {
+                throw new ValidationException(sprintf('API request class [%s] must extend %s.', $requestClass, RpcRequest::class));
+            }
+            $api['endpoint'] = ($this->baseUrl !== '' ? $this->baseUrl : 'https://api.weixin.qq.com') . $request->getUrl();
+            $api['method'] = $request->getMethod();
+        }
         $url = $this->resolveUrl((string) ($api['endpoint'] ?? ''));
         if ($url === '') {
             throw new ValidationException(sprintf('API [%s] has no parsed endpoint in the documentation manifest.', $apiName));
@@ -162,9 +170,9 @@ final class WechatStoreClient
         return is_array($manifest['apis'] ?? null) ? array_column($manifest['apis'], null, 'name') : [];
     }
 
-    protected function createApiRequest(string $apiName): PendingRequest
+    protected function createApiRequest(string $apiName, string $requestClass): PendingRequest
     {
-        return new PendingRequest($this, $apiName);
+        return new PendingRequest($this, $apiName, $requestClass);
     }
 
     /** @return array<string, mixed> */

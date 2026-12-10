@@ -22,6 +22,7 @@ final class PendingRequest
     public function __construct(
         private readonly WechatStoreClient $client,
         private readonly string $apiName,
+        private readonly ?string $requestClass = null,
     ) {}
 
     /** @param array<string, mixed> $params */
@@ -43,6 +44,6 @@ final class PendingRequest
     /** @throws ValidationException */
     public function send(): array
     {
-        return $this->client->call($this->apiName, $this->params);
+        return $this->client->call($this->apiName, $this->params, $this->requestClass);
     }
 }

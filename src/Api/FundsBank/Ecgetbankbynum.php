@@ -1,0 +1,25 @@
+<?php
+
+declare(strict_types=1);
+/**
+ * This file is part of WeChat Shop SDK for PHP.
+ *
+ * @link     https://github.com/whalesky-labs/wechatStore-sdk-php
+ * @document https://developers.weixin.qq.com/doc/store/shop/dev_before/guide.html
+ * @contact  westng
+ * @license  MIT
+ */
+
+namespace WechatStoreSdk\Api\FundsBank;
+
+use WechatStoreSdk\Client\RpcRequest;
+
+/** 根据卡号查银行信息。 */
+final class Ecgetbankbynum extends RpcRequest
+{
+    protected string $url = '/shop/funds/getbankbynum';
+
+    protected string $method = 'POST';
+
+    protected string $content_type = 'application/json';
+}

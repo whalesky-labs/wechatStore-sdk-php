@@ -1,0 +1,25 @@
+<?php
+
+declare(strict_types=1);
+/**
+ * This file is part of WeChat Shop SDK for PHP.
+ *
+ * @link     https://github.com/whalesky-labs/wechatStore-sdk-php
+ * @document https://developers.weixin.qq.com/doc/store/shop/dev_before/guide.html
+ * @contact  westng
+ * @license  MIT
+ */
+
+namespace WechatStoreSdk\Api\Brand;
+
+use WechatStoreSdk\Client\RpcRequest;
+
+/** 获取品牌资质申请列表。 */
+final class Getbrandlistlogic extends RpcRequest
+{
+    protected string $url = '/channels/ec/brand/list/get';
+
+    protected string $method = 'POST';
+
+    protected string $content_type = 'application/json';
+}
