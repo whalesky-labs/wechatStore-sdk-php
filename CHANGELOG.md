@@ -1,18 +1,26 @@
-# Changelog
+# 更新日志 / Changelog
 
-This file records user-visible changes for each SDK release.
+记录各版本面向用户的变更。
+Records user-visible changes for each SDK release.
 
-## [Unreleased]
+## [未发布 / Unreleased]
 
-### Added
+### 新增 / Added
 
-- Added request classes and client methods for 292 documented WeChat Shop APIs. Each request class declares its endpoint path, HTTP method, and content type.
-- Added service-provider authorization helpers for component tokens, pre-authorization codes, authorizer information, and authorizer access tokens.
-- Added callback signature verification, message decryption, XML parsing, and event dispatch for 43 documented callback events.
-- Added multipart image upload support and the documented video upload API flow.
-- Added automatic runtime detection for FPM, CLI, and Swoole/OpenSwoole coroutine environments. Runtime mode can be overridden with `WechatStoreClient::setRuntimeMode()` or the `WECHATSTORE_RUNTIME_MODE` environment variable. `OCEANENGINE_RUNTIME_MODE` is also supported for compatibility.
-- Added repository setup instructions, API catalog import scripts, test coverage, and CI and release workflows.
+- 新增微信小店官方文档中 292 个 API 的请求类和客户端快捷方法。每个请求类声明接口路径、HTTP 方法和内容类型。
+  - Added request classes and client methods for 292 documented WeChat Shop APIs. Each request class declares its endpoint path, HTTP method, and content type.
+- 新增服务商授权辅助功能，支持获取组件 Token、预授权码、授权账号信息和商家授权 Token。
+  - Added service-provider authorization helpers for component tokens, pre-authorization codes, authorizer information, and authorizer access tokens.
+- 新增回调签名校验、消息解密、XML 解析，以及 43 种官方回调事件的分发功能。
+  - Added callback signature verification, message decryption, XML parsing, and event dispatch for 43 documented callback events.
+- 新增 multipart 图片上传支持和官方文档描述的视频上传 API 调用流程。
+  - Added multipart image upload support and the documented video upload API flow.
+- 新增 FPM、CLI 和 Swoole/OpenSwoole 协程环境的自动识别。可通过 `WechatStoreClient::setRuntimeMode()` 或 `WECHATSTORE_RUNTIME_MODE` 环境变量覆盖运行模式，同时兼容 `OCEANENGINE_RUNTIME_MODE`。
+  - Added automatic runtime detection for FPM, CLI, and Swoole/OpenSwoole coroutine environments. Runtime mode can be overridden with `WechatStoreClient::setRuntimeMode()` or the `WECHATSTORE_RUNTIME_MODE` environment variable. `OCEANENGINE_RUNTIME_MODE` is also supported for compatibility.
+- 新增项目安装与使用说明、API 清单导入脚本、测试覆盖，以及 CI 和发布工作流。
+  - Added repository setup instructions, API catalog import scripts, test coverage, and CI and release workflows.
 
-### Changed
+### 变更 / Changed
 
-- Reuse Guzzle clients with matching configuration in FPM and CLI modes. Swoole mode bypasses the global client pool by default.
+- FPM 和 CLI 模式默认复用配置相同的 Guzzle Client。Swoole 模式默认绕过全局 Client 池。
+  - Reuse Guzzle clients with matching configuration in FPM and CLI modes. Swoole mode bypasses the global client pool by default.
