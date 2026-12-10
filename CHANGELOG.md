@@ -7,8 +7,15 @@ Records user-visible changes for each SDK release.
 
 ### 中文
 
+### English
+
+## [1.0.0] - 2026-12-10
+
+### 中文
+
 #### 新增
 
+- 首次发布微信小店 PHP SDK，采用 MIT License。
 - 新增微信小店官方文档中 292 个 API 的请求类和客户端快捷方法。每个请求类声明接口路径、HTTP 方法和内容类型。
 - 新增服务商授权辅助功能，支持获取组件 Token、预授权码、授权账号信息和商家授权 Token。
 - 新增回调签名校验、消息解密、XML 解析，以及 43 种官方回调事件的分发功能。
@@ -28,6 +35,7 @@ Records user-visible changes for each SDK release.
 
 #### Added
 
+- Initial release of the WeChat Shop PHP SDK under the MIT License.
 - Added request classes and client methods for 292 documented WeChat Shop APIs. Each request class declares its endpoint path, HTTP method, and content type.
 - Added service-provider authorization helpers for component tokens, pre-authorization codes, authorizer information, and authorizer access tokens.
 - Added callback signature verification, message decryption, XML parsing, and event dispatch for 43 documented callback events.
