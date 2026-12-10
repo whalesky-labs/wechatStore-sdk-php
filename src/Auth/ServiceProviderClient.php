@@ -12,8 +12,8 @@ declare(strict_types=1);
 
 namespace WechatStoreSdk\Auth;
 
-use GuzzleHttp\Client;
 use GuzzleHttp\ClientInterface;
+use WechatStoreSdk\Client\HttpClientFactory;
 use WechatStoreSdk\Exception\ApiException;
 use WechatStoreSdk\Exception\TransportException;
 use WechatStoreSdk\Exception\ValidationException;
@@ -30,7 +30,7 @@ final class ServiceProviderClient
         ?TransportInterface $transport = null,
         ?ClientInterface $httpClient = null,
     ) {
-        $this->transport = $transport ?? new GuzzleTransport($httpClient ?? new Client(['timeout' => 30]));
+        $this->transport = $transport ?? new GuzzleTransport($httpClient ?? HttpClientFactory::create(['timeout' => 30]));
     }
 
     /** @return array<string, mixed> */

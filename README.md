@@ -30,6 +30,22 @@
 
 运行时依赖为 Guzzle 7。默认客户端适用于 PHP-FPM、普通 CLI 和长驻进程，可通过 `TransportInterface` 注入项目自己的 HTTP 实现。
 
+### 运行环境自适配
+
+- 默认 `auto`，自动识别 PHP-FPM、CLI 和 Swoole 协程环境。
+- FPM 和 CLI 模式下，SDK 默认复用配置相同的 Guzzle Client。
+- Swoole 模式下，SDK 默认跳过全局 Client 池，为每个 SDK 客户端创建独立的 Guzzle Client。
+- 可通过 `WechatStoreSdk\Client\WechatStoreClient::setRuntimeMode('fpm|cli|swoole|auto')` 手动覆盖运行模式。
+- 也可通过环境变量 `WECHATSTORE_RUNTIME_MODE` 设置运行模式，同时兼容 `OCEANENGINE_RUNTIME_MODE`。
+
+手动设置运行模式的示例：
+
+```php
+use WechatStoreSdk\Client\WechatStoreClient;
+
+WechatStoreClient::setRuntimeMode('swoole');
+```
+
 ## 安装
 
 目前 SDK 尚未发布至 Packagist。可在本地项目中配置 Composer path repository：

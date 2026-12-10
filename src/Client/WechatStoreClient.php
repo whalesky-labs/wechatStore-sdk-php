@@ -12,7 +12,6 @@ declare(strict_types=1);
 
 namespace WechatStoreSdk\Client;
 
-use GuzzleHttp\Client;
 use GuzzleHttp\ClientInterface;
 use WechatStoreSdk\Exception\ApiException;
 use WechatStoreSdk\Exception\ValidationException;
@@ -43,7 +42,7 @@ final class WechatStoreClient
     ) {
         $this->accessToken = (string) ($options['accessToken'] ?? $options['authorizerAccessToken'] ?? '');
         $this->baseUrl = rtrim((string) ($options['baseUrl'] ?? ''), '/');
-        $this->transport = $transport ?? new GuzzleTransport($httpClient ?? new Client([
+        $this->transport = $transport ?? new GuzzleTransport($httpClient ?? HttpClientFactory::create([
             'connect_timeout' => (float) ($options['connectTimeout'] ?? 10),
             'timeout' => (float) ($options['timeout'] ?? 30),
             'headers' => ['User-Agent' => (string) ($options['userAgent'] ?? 'WechatStoreSdk-PHP/1.0')],
@@ -60,6 +59,16 @@ final class WechatStoreClient
         $this->resolveApi($name);
 
         return new PendingRequest($this, $name);
+    }
+
+    public static function setRuntimeMode(string $mode): void
+    {
+        RuntimeMode::set($mode);
+    }
+
+    public static function getRuntimeMode(): string
+    {
+        return RuntimeMode::get();
     }
 
     public function appId(): string
